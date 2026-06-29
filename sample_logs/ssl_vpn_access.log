@@ -1,0 +1,21 @@
+# Synthetic SSL-VPN access logs for demo/testing
+2026-06-01T10:00:01Z AUTH_FAILURE user=admin ip=203.0.113.10 country=RU reason=invalid_password
+2026-06-01T10:00:15Z AUTH_FAILURE user=admin ip=203.0.113.10 country=RU reason=invalid_password
+2026-06-01T10:00:30Z AUTH_FAILURE user=admin ip=203.0.113.10 country=RU reason=invalid_password
+2026-06-01T10:00:46Z AUTH_FAILURE user=admin ip=203.0.113.10 country=RU reason=invalid_password
+2026-06-01T10:01:05Z AUTH_FAILURE user=admin ip=203.0.113.10 country=RU reason=invalid_password
+2026-06-01T10:02:33Z AUTH_SUCCESS user=shankar ip=10.10.1.25 country=IN session=sess-1001
+2026-06-01T10:05:12Z AUTH_FAILURE user=testuser ip=198.51.100.21 country=US reason=invalid_password
+2026-06-01T10:05:29Z AUTH_FAILURE user=testuser ip=198.51.100.22 country=US reason=invalid_password
+2026-06-01T10:05:52Z AUTH_FAILURE user=testuser ip=198.51.100.23 country=US reason=invalid_password
+2026-06-01T10:06:11Z AUTH_FAILURE user=testuser ip=198.51.100.24 country=US reason=invalid_password
+2026-06-01T10:20:02Z AUTH_SUCCESS user=developer1 ip=172.16.10.9 country=IN session=sess-1002
+2026-06-01T10:21:14Z AUTH_SUCCESS user=developer2 ip=172.16.10.9 country=IN session=sess-1003
+2026-06-01T10:22:43Z AUTH_SUCCESS user=developer3 ip=172.16.10.9 country=IN session=sess-1004
+2026-06-01T11:10:00Z ACCESS_DENIED user=guest ip=192.0.2.44 country=IR reason=geo_blocked
+2026-06-01T11:12:00Z AUTH_SUCCESS user=contractor ip=192.0.2.45 country=KP session=sess-1005
+2026-06-01T13:40:00Z SESSION_END user=shankar ip=10.10.1.25 country=IN session=sess-1001 duration=218
+2026-06-01T19:05:00Z SESSION_END user=contractor ip=192.0.2.45 country=KP session=sess-1005 duration=473
+2026-06-01T20:30:00Z SESSION_END user=developer1 ip=172.16.10.9 country=IN session=sess-1002 duration=610
+2026-06-01T20:32:00Z SESSION_END user=developer2 ip=172.16.10.9 country=IN session=sess-1003 duration=611
+2026-06-01T20:34:00Z SESSION_END user=developer3 ip=172.16.10.9 country=IN session=sess-1004 duration=612
